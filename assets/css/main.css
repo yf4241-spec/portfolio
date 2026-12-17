@@ -186,7 +186,7 @@ img, video { display: block; }
 .hero__title span { display: block; white-space: nowrap; }
 .hero__sub {
   margin: clamp(18px, 2.2vw, 30px) auto 0;
-  max-width: 760px;
+  max-width: 900px;
   font-size: clamp(15px, 1.55vw, 21px);
   line-height: 1.5;
   color: rgba(255, 255, 255, .8);
@@ -306,6 +306,14 @@ body.is-loaded .hero__cue { transition: opacity 1s ease .9s; }
   white-space: nowrap;
 }
 .clients__list li:hover { color: rgba(255, 255, 255, .95); }
+
+.resume-meta {
+  margin-top: clamp(14px, 1.6vw, 22px);
+  font-size: 14px;
+  line-height: 1.6;
+  letter-spacing: .02em;
+  color: var(--ink-3);
+}
 
 /* ==========================================================================
    区块通用
