@@ -177,7 +177,7 @@ img, video { display: block; }
   margin-bottom: clamp(16px, 2vw, 26px);
 }
 .hero__title {
-  font-size: clamp(29px, 6.9vw, 100px);
+  font-size: clamp(24px, 6.9vw, 100px);
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: -.035em;
